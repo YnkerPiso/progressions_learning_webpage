@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Պրոգրեսիաներ — թվաբանական և երկրաչափական</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">Σ</span>
+        <span>
+          <b>ProgressionLab</b>
+          <small>թվաբանական · երկրաչափական · քննություն</small>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="Main navigation">
+        <a href="#learn">Սովորել</a>
+        <a href="#formulas">Բանաձևեր</a>
+        <a href="#visuals">Պատկերներ</a>
+        <a href="#games">Խաղեր</a>
+        <a href="#practice">CSV հարցեր</a>
+      </nav>
+      <button id="themeBtn" class="ghost-btn" type="button">🌙 Dark</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Math Set 1 · Բաժին 6 · MCQ</p>
+          <h1>Պրոգրեսիաներ՝ գեղեցիկ, տեսանելի ու խաղերով</h1>
+          <p class="lead">
+            Այս էջը պատրաստված է քո ուղարկած 92 հարցերի թեմայի համար․ թվաբանական պրոգրեսիա,
+            երկրաչափական պրոգրեսիա, գումարներ, ընդհանուր անդամ, հաջորդականություններ և բազմապատիկներ։
+          </p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#practice">Սկսել հարցերից</a>
+            <a class="secondary-btn" href="#visuals">Տեսնել դինամիկ պատկերները</a>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <div class="mini-board">
+            <div class="sequence-line">
+              <span>2</span><span>5</span><span>8</span><span>11</span><span>…</span>
+            </div>
+            <div class="arrow-row">
+              <b>+3</b><b>+3</b><b>+3</b>
+            </div>
+            <p><b>Թվաբանական</b>՝ նույն թիվն է ավելանում։</p>
+          </div>
+          <div class="mini-board accent">
+            <div class="sequence-line">
+              <span>3</span><span>6</span><span>12</span><span>24</span><span>…</span>
+            </div>
+            <div class="arrow-row">
+              <b>×2</b><b>×2</b><b>×2</b>
+            </div>
+            <p><b>Երկրաչափական</b>՝ նույն թվով է բազմապատկվում։</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-strip">
+        <div><b id="questionCount">92</b><span>CSV հարց</span></div>
+        <div><b id="formulaCount">18</b><span>բանաձև</span></div>
+        <div><b>3</b><span>դինամիկ visual</span></div>
+        <div><b>3</b><span>խաղ/մարզում</span></div>
+      </div>
+    </section>
+
+    <section id="learn" class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Սովորել արագ</p>
+          <h2>Ինչ է պետք հասկանալ քննության համար</h2>
+        </div>
+        <p>Այս թեմայում ամեն ինչ պտտվում է երկու հարցի շուրջ՝ <b>ինչպես գտնել n-րդ անդամը</b> և <b>ինչպես գտնել գումարը</b>։</p>
+      </div>
+
+      <div class="topic-grid">
+        <article class="topic-card">
+          <span class="topic-icon">+</span>
+          <h3>Թվաբանական պրոգրեսիա</h3>
+          <p>Հաջորդ անդամը ստացվում է նախորդին նույն թիվը՝ <b>d</b>, ավելացնելով։</p>
+          <code>aₙ = a₁ + (n − 1)d</code>
+        </article>
+        <article class="topic-card">
+          <span class="topic-icon">×</span>
+          <h3>Երկրաչափական պրոգրեսիա</h3>
+          <p>Հաջորդ անդամը ստացվում է նախորդը նույն թվով՝ <b>q</b>, բազմապատկելով։</p>
+          <code>bₙ = b₁ · qⁿ⁻¹</code>
+        </article>
+        <article class="topic-card">
+          <span class="topic-icon">Σ</span>
+          <h3>Գումարներ</h3>
+          <p>Երկու պրոգրեսիաներն էլ ունեն արագ գումարման բանաձևեր՝ առանց բոլոր անդամները հաշվելու։</p>
+          <code>Sₙ = n(a₁+aₙ)/2</code>
+        </article>
+        <article class="topic-card">
+          <span class="topic-icon">#</span>
+          <h3>Համար, քանակ, բազմապատիկներ</h3>
+          <p>Բազմապատիկները հաճախ թաքնված թվաբանական պրոգրեսիա են։</p>
+          <code>12, 16, 20, …, 96</code>
+        </article>
+      </div>
+    </section>
+
+    <section id="formulas" class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Բանաձևերի գրադարան</p>
+          <h2>Բանաձևեր + որտեղից են գալիս</h2>
+        </div>
+        <p>Սեղմիր ֆիլտրերը, որոնիր բառով, կամ պատճենիր բանաձևը։</p>
+      </div>
+
+      <div class="toolbar">
+        <input id="formulaSearch" type="search" placeholder="Որոնել՝ aₙ, Sₙ, q, գումար..." />
+        <div class="pill-row" id="formulaFilters"></div>
+      </div>
+
+      <div id="formulaGrid" class="formula-grid"></div>
+    </section>
+
+    <section id="visuals" class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Դինամիկ պատկերներ</p>
+          <h2>Տես՝ ինչպես են աշխատում պրոգրեսիաները</h2>
+        </div>
+        <p>Փոխիր թվերը, և արժեքները կթարմացվեն։ Սա օգնում է ոչ թե անգիր անել, այլ հասկանալ։</p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab active" data-visual-tab="arith">Թվաբանական</button>
+        <button class="tab" data-visual-tab="geo">Երկրաչափական</button>
+        <button class="tab" data-visual-tab="multiples">Բազմապատիկներ</button>
+      </div>
+
+      <div class="visual-panel active" id="visual-arith">
+        <div class="visual-grid">
+          <div class="control-card">
+            <h3>Թվաբանական պրոգրեսիայի visual</h3>
+            <label>a₁ <input id="apA1" type="range" min="-10" max="20" value="2" /></label>
+            <label>d <input id="apD" type="range" min="-8" max="10" value="3" /></label>
+            <label>n <input id="apN" type="range" min="2" max="12" value="6" /></label>
+            <div id="apStats" class="stat-box"></div>
+          </div>
+          <div>
+            <div id="apSequence" class="sequence-visual"></div>
+            <svg id="apSvg" viewBox="0 0 720 180" class="wide-svg" aria-label="Arithmetic progression number line"></svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="visual-panel" id="visual-geo">
+        <div class="visual-grid">
+          <div class="control-card">
+            <h3>Երկրաչափական պրոգրեսիայի visual</h3>
+            <label>b₁ <input id="gpB1" type="range" min="-8" max="12" value="3" /></label>
+            <label>q <input id="gpQ" type="range" min="-3" max="4" step="0.5" value="2" /></label>
+            <label>n <input id="gpN" type="range" min="2" max="10" value="6" /></label>
+            <div id="gpStats" class="stat-box"></div>
+          </div>
+          <div>
+            <div id="gpSequence" class="sequence-visual"></div>
+            <svg id="gpSvg" viewBox="0 0 720 250" class="wide-svg" aria-label="Geometric progression bar visual"></svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="visual-panel" id="visual-multiples">
+        <div class="visual-grid">
+          <div class="control-card">
+            <h3>Բազմապատիկները որպես պրոգրեսիա</h3>
+            <label>բազմապատիկ <input id="mulStep" type="range" min="2" max="12" value="4" /></label>
+            <label>սկիզբ <input id="mulStart" type="range" min="1" max="50" value="10" /></label>
+            <label>վերջ <input id="mulEnd" type="range" min="40" max="160" value="100" /></label>
+            <div id="mulStats" class="stat-box"></div>
+          </div>
+          <div>
+            <div id="mulSequence" class="sequence-visual"></div>
+            <svg id="mulSvg" viewBox="0 0 720 190" class="wide-svg" aria-label="Multiples visual"></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="games" class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Խաղեր</p>
+          <h2>Հիշիր բանաձևերը և տարբերիր տեսակները</h2>
+        </div>
+        <p>Խաղերը պահում են վիճակագրությունը browser-ի մեջ։</p>
+      </div>
+
+      <div class="game-grid">
+        <article class="game-card">
+          <div class="game-head">
+            <h3>Բանաձևերի հիշելու խաղ</h3>
+            <button id="newFormulaGameBtn" class="ghost-btn">Նոր խաղ</button>
+          </div>
+          <p class="muted">Կքարտը ցույց կտա բանաձևի ձախ կամ աջ կողմը, դու գրիր բացակայող մասը։</p>
+          <div class="flash-card" id="formulaCard">Սեղմիր «Նոր խաղ»</div>
+          <input id="formulaAnswer" class="answer-input" placeholder="Գրիր բացակայող մասը..." />
+          <div class="button-row">
+            <button id="checkFormulaBtn" class="primary-btn small">Ստուգել</button>
+            <button id="showFormulaBtn" class="secondary-btn small">Ցույց տալ</button>
+            <button id="nextFormulaBtn" class="ghost-btn small">Հաջորդ</button>
+          </div>
+          <div id="formulaFeedback" class="feedback"></div>
+        </article>
+
+        <article class="game-card">
+          <div class="game-head">
+            <h3>Տարբերիր պրոգրեսիան</h3>
+            <button id="newIdentifyBtn" class="ghost-btn">Նոր շարք</button>
+          </div>
+          <p class="muted">Նայիր թվերի շարքին և ընտրիր՝ թվաբանական է, երկրաչափական, թե ոչ։</p>
+          <div class="flash-card" id="identifySequence">2, 5, 8, 11</div>
+          <div class="choice-row">
+            <button data-identify="arithmetic">Թվաբանական</button>
+            <button data-identify="geometric">Երկրաչափական</button>
+            <button data-identify="none">Ոչ մեկը</button>
+          </div>
+          <div id="identifyFeedback" class="feedback"></div>
+        </article>
+
+        <article class="game-card">
+          <h3>Վիճակագրություն</h3>
+          <div id="gameStats" class="stats-list"></div>
+          <button id="resetStatsBtn" class="danger-btn">Մաքրել վիճակագրությունը</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="practice" class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Քո CSV-ից</p>
+          <h2>92 իրական հարց՝ Math Set 1 Բաժին 6</h2>
+        </div>
+        <p>Եթե CSV-ում OCR վնասված տեղ կա, էջը ցույց կտա նույն աղբյուրի ID-ն, որ հեշտ գտնես ու ուղղես։</p>
+      </div>
+
+      <div class="practice-layout">
+        <aside class="practice-sidebar">
+          <h3>Ֆիլտրեր</h3>
+          <input id="practiceSearch" type="search" placeholder="Որոնել հարցերում..." />
+          <select id="practiceTopic">
+            <option value="all">Բոլոր թեմաները</option>
+            <option value="arithmetic">Թվաբանական</option>
+            <option value="geometric">Երկրաչափական</option>
+            <option value="counting">Բազմապատիկ/քանակ</option>
+            <option value="mixed">Խառը</option>
+          </select>
+          <select id="practiceGroup">
+            <option value="all">Բոլոր խմբերը</option>
+          </select>
+          <button id="randomQuestionBtn" class="primary-btn full">Պատահական հարց</button>
+          <button id="nextQuestionBtn" class="secondary-btn full">Հաջորդ հարց</button>
+          <div id="practiceStats" class="stat-box"></div>
+        </aside>
+
+        <article class="question-card">
+          <div class="question-meta" id="questionMeta">Ընտրիր հարց</div>
+          <div class="question-text" id="questionText"></div>
+          <div id="answerOptions" class="answer-options"></div>
+          <div class="button-row">
+            <button id="checkQuestionBtn" class="primary-btn small">Ստուգել</button>
+            <button id="showQuestionBtn" class="secondary-btn small">Ցույց տալ</button>
+            <button id="solutionQuestionBtn" class="ghost-btn small">Լուծում</button>
+          </div>
+          <div id="questionFeedback" class="feedback"></div>
+          <div id="solutionPanel" class="solution-panel"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>ProgressionLab · works offline · based on your uploaded CSV</p>
+  </footer>
+
+  <script src="data/progression-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
